@@ -1,0 +1,13 @@
+El protected es para poder heredar los atributos (tambien son las caracteristicas de un objeto)
+a las clases hijas para poder ahorrar exceso de codigo y mejor legibilidad al programar. En un UML
+el protected se representa con un #.
+
+La herencia en el UMl se representa con una flecha con la punta blanca indicando que las clases hijas
+puedan usar sus atributos y metodos de sus clases padre, para usarlo se debe usar extends.
+
+En este laboratorio se puede presenciar el uso de protected en la clase Mascota (Clase Padre) para que después
+le herede esos atributos en su constructor con un super en las clases Perro y Gato (Clases hijas), además le hereda
+los metodos con un @override para poder tener los mismos metodos, pero distintas acciones.
+
+Tambien vemos la herencia en las clases gato y perro que aparece extends, donde llamamos a la clase Mascota para que
+nos pueda heredar sus atributos.
